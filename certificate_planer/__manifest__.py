@@ -46,6 +46,7 @@
         "web.assets_backend": [
             "certificate_planer/static/src/css/style.css",
             "certificate_planer/static/src/js/revision_selection_confirm.js",
+            "certificate_planer/static/src/js/static_list_natural_sort.js",
         ],
     },
     "installable": True,
