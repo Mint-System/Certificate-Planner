@@ -58,7 +58,6 @@
                         class="oe_edit_only"
                     >Note: A Certificate is linked by Documents and Issues.</p>
           <group>
-            <field name="document_ids" context="{'default_certificate_id': id}" />
             <field name="change_ids" context="{'default_certificate_id': id}">
               <tree limit="200" delete="true">
                 <field name="certificate_id" />
@@ -70,6 +69,7 @@
                 <field name="description" />
               </tree>
             </field>
+            <field name="document_ids" context="{'default_certificate_id': id}" />
           </group>
           <p>Last edit by <field name="write_uid" />
  on <field name="write_date" />
